@@ -34,7 +34,7 @@ import kotlin.concurrent.thread
  *   Android 10 only the focused app may read it, so it is read in [onWindowFocusChanged], never
  *   in onCreate.
  *
- * A summary comes from Mercury 3 ([SummaryCall]) and is then read the same way. Closing the
+ * A summary comes from GPT-6 Luna Fast ([SummaryCall]) and is then read the same way. Closing the
  * pop-up ends the reading; a newer pop-up taking over the reading closes this one.
  */
 class SummarizeActivity : Activity(), SentencePlayer.Listener {
@@ -141,7 +141,7 @@ class SummarizeActivity : Activity(), SentencePlayer.Listener {
             runOnUiThread { if (summaryCall != null) showStatus(getString(R.string.retrying_notice, reason, next, max)) }
         })
         summaryCall = c
-        thread(name = "openWisprReader-summary") {
+        thread(name = "openAiReader-summary") {
             val begun = System.currentTimeMillis()
             val result = runCatching { c.execute() }
             val elapsed = System.currentTimeMillis() - begun
@@ -241,7 +241,7 @@ class SummarizeActivity : Activity(), SentencePlayer.Listener {
     }
 
     private companion object {
-        const val TAG = "openWisprReader"
+        const val TAG = "openAiReader"
         /** Share of the screen the pop-up may take, across and down. */
         const val SIZE = 0.95f
         /** The "Read aloud" activity-alias in the manifest. */

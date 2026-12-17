@@ -17,7 +17,4 @@
     <color name="text_hint">#FF8F92A1</color>
     <color name="disabled">#1F1B1C22</color>
     <color name="ripple">#1F3D5AFE</color>
-
-    <!-- Launcher icon background. -->
-    <color name="launcher_background">#FF3D5AFE</color>
 </resources>

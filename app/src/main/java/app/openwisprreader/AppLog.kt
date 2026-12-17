@@ -24,7 +24,7 @@ object AppLog {
 
     @Volatile private var dir: File? = null
     private val writer = Executors.newSingleThreadExecutor { task ->
-        Thread(task, "openWisprReader-log").apply { isDaemon = true }
+        Thread(task, "openAiReader-log").apply { isDaemon = true }
     }
     private val time = SimpleDateFormat("MM-dd HH:mm:ss.SSS", Locale.US)
 

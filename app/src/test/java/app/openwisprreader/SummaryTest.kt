@@ -12,7 +12,7 @@ class SummaryTest {
     @Test
     fun requestMatchesPocketSpeak() {
         val json = JSONObject(SummaryCall.requestJson("x".repeat(150_000)))
-        assertEquals("inception/mercury-3", json.getString("model"))
+        assertEquals("openai/gpt-6-luna-fast", json.getString("model"))
         assertEquals(700, json.getInt("max_tokens"))
         assertEquals("none", json.getJSONObject("reasoning").getString("effort"))
         val messages = json.getJSONArray("messages")

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">openWisprReader</string>
+    <string name="app_name">openAiReader</string>
 
     <!-- Menu, share-sheet and tile names. -->
     <string name="summarize_label">Summarize</string>
@@ -25,7 +25,7 @@
     <string name="nothing_to_read">There is no text to read.</string>
     <string name="clipboard_empty">The clipboard is empty. Copy some text first, then tap the tile again.</string>
     <string name="clipboard_not_text">The clipboard holds no text. Copy some text first, then tap the tile again.</string>
-    <string name="api_key_needed">Add your AI Gateway API key in openWisprReader first.</string>
+    <string name="api_key_needed">Add your AI Gateway API key in openAiReader first.</string>
 
     <!-- Setup screen. -->
     <string name="howto_title">How to use</string>
@@ -39,6 +39,6 @@
     <string name="api_key_none">No key saved.</string>
     <string name="api_key_saved">Key saved.</string>
     <string name="api_key_testing">Testing…</string>
-    <string name="api_key_test_ok">The key works and inception/mercury-3 answered.</string>
+    <string name="api_key_test_ok">The key works and %1$s answered.</string>
     <string name="api_key_test_failed">Test failed: %1$s</string>
 </resources>

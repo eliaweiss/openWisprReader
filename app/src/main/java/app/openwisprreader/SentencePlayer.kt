@@ -31,7 +31,7 @@ object SentencePlayer {
         fun onEnded()
     }
 
-    private const val TAG = "openWisprReader"
+    private const val TAG = "openAiReader"
     /** Short sentences last about a second, less than one gateway round trip (2-4 s). */
     private const val PREFETCH_AHEAD = 3
 

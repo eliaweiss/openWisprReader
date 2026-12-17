@@ -6,10 +6,10 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /**
- * A spoken summary from Inception Mercury 3 (inception/mercury-3) through AI Gateway's
- * Chat Completions endpoint, ported from pocket-speak's summarize command. Mercury 3 is a
- * diffusion model: with reasoning effort "none" it answers in about a second. [cancel] aborts the
- * request from another thread.
+ * A spoken summary from OpenAI GPT-6 Luna Fast (openai/gpt-6-luna-fast) through AI Gateway's
+ * Chat Completions endpoint, ported from pocket-speak's summarize command. With reasoning effort
+ * "none" it answers in about a second, and in under two for 25,000 characters. [cancel] aborts
+ * the request from another thread.
  */
 class SummaryCall(
     private val apiKey: String,
@@ -33,7 +33,7 @@ class SummaryCall(
 
     companion object {
         const val ENDPOINT = "https://ai-gateway.vercel.sh/v1/chat/completions"
-        const val MODEL = "inception/mercury-3"
+        const val MODEL = "openai/gpt-6-luna-fast"
         /** More than this is never sent (cost, and a summary of a book is not a summary). */
         const val MAX_INPUT_CHARS = 100_000
         /**
@@ -111,7 +111,7 @@ class SummaryCall(
         )
 
         /**
-         * Safety net for the prompt's "no identifiers" rule, which Mercury does not always follow:
+         * Safety net for the prompt's "no identifiers" rule, which models do not always follow:
          * removes identifiers longer than 4 characters. Amounts (1,250), dates, versions (v2.4)
          * and short references (#812) are kept, and so are paragraph breaks.
          */

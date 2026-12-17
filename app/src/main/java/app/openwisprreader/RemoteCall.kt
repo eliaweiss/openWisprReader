@@ -247,7 +247,7 @@ class RemoteCall(
     private fun elapsedMs(since: Long) = (System.nanoTime() - since) / 1_000_000
 
     companion object {
-        private const val TAG = "openWisprReader"
+        private const val TAG = "openAiReader"
         private const val MAX_LOGGED_DETAIL = 200
         private const val MAX_BACKOFF_MS = 8_000L
         private const val MAX_RETRY_AFTER_MS = 10_000L
@@ -260,7 +260,7 @@ class RemoteCall(
         }
 
         private val pool = Executors.newCachedThreadPool { task ->
-            Thread(task, "openWisprReader-remote").apply { isDaemon = true }
+            Thread(task, "openAiReader-remote").apply { isDaemon = true }
         }
 
         fun classify(e: Throwable): RemoteFailureKind = when (e) {

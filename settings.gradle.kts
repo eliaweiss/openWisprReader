@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "openWisprReader"
+rootProject.name = "openAiReader"
 include(":app")

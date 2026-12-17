@@ -18,6 +18,6 @@ class ReaderApp : Application() {
     }
 
     private companion object {
-        const val TAG = "openWisprReader"
+        const val TAG = "openAiReader"
     }
 }

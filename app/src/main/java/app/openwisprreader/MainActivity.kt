@@ -42,7 +42,7 @@ class MainActivity : Activity() {
         refresh()
     }
 
-    /** Summarizes one short sentence: proves the key works and Mercury 3 is available to it. */
+    /** Summarizes one short sentence: proves the key works and the summary model is available to it. */
     private fun testKey() {
         val key = ApiKeyStore.get(this)
         if (key == null) {
@@ -50,12 +50,12 @@ class MainActivity : Activity() {
             return
         }
         apiKeyStatus.setText(R.string.api_key_testing)
-        thread(name = "openWisprReader-key-test") {
+        thread(name = "openAiReader-key-test") {
             val result = runCatching { SummaryCall(key, TEST_TEXT).execute() }
             main.post {
                 if (isDestroyed) return@post
                 apiKeyStatus.text = result.fold(
-                    onSuccess = { getString(R.string.api_key_test_ok) },
+                    onSuccess = { getString(R.string.api_key_test_ok, SummaryCall.MODEL) },
                     onFailure = { getString(R.string.api_key_test_failed, it.message ?: it.javaClass.simpleName) },
                 )
             }

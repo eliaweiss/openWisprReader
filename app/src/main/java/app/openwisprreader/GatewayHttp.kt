@@ -35,7 +35,7 @@ object GatewayHttp {
         .build()
 
     private const val MAX_IDLE_CONNECTIONS = 5
-    private const val TAG = "openWisprReader"
+    private const val TAG = "openAiReader"
 
     /** Closes every idle connection, so the next request opens a new one. */
     fun dropIdleConnections() = client.connectionPool.evictAll()

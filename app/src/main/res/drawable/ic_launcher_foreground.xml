@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground: an open book with an AI sparkle, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52.8,55C47,51 40,50 33,51L33,74C40,73.5 47,74.5 52.8,78Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M55.2,55C61,51 68,50 75,51L75,74C68,73.5 61,74.5 55.2,78Z" />
+    <path
+        android:strokeColor="#FF12A383"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M37.5,58.5C41,58.2 45,58.8 48.5,60.5M37.5,63.5C41,63.2 45,63.8 48.5,65.5M37.5,68.5C40,68.3 42.5,68.6 45,69.3M59.5,60.5C63,58.8 67,58.2 70.5,58.5M59.5,65.5C63,63.8 67,63.2 70.5,63.5M59.5,70.5C62,69.6 64.5,69.2 67,69.2" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,28Q55.3,36.7 64,38Q55.3,39.3 54,48Q52.7,39.3 44,38Q52.7,36.7 54,28Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M69,27Q69.6,30.4 73,31Q69.6,31.6 69,35Q68.4,31.6 65,31Q68.4,30.4 69,27Z" />
+</vector>

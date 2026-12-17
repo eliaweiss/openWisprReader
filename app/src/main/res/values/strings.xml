@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">openWisprReader</string>
+
+    <!-- Menu, share-sheet and tile names. -->
+    <string name="summarize_label">Summarize</string>
+    <string name="read_aloud_label">Read aloud</string>
+
+    <!-- The pop-up. -->
+    <string name="summary_title">Summary</string>
+    <string name="reader_title">Read aloud</string>
+    <string name="reader_preparing">Preparing…</string>
+    <string name="reader_previous">Previous sentence</string>
+    <string name="reader_next">Next sentence</string>
+    <string name="reader_pause">Pause</string>
+    <string name="reader_play">Play</string>
+    <string name="summary_working">Summarizing %1$s characters…</string>
+    <string name="summary_failed">Summary failed: %1$s</string>
+    <string name="summary_copy">Copy</string>
+    <string name="summary_close">Close</string>
+    <string name="preview_copied">Copied</string>
+    <string name="speech_failed">Read aloud failed: %1$s</string>
+    <string name="retrying_notice">%1$s. Trying again (%2$d of %3$d)…</string>
+    <string name="tap_to_retry">%1$s\nTap here to try again.</string>
+    <string name="nothing_to_read">There is no text to read.</string>
+    <string name="clipboard_empty">The clipboard is empty. Copy some text first, then tap the tile again.</string>
+    <string name="clipboard_not_text">The clipboard holds no text. Copy some text first, then tap the tile again.</string>
+    <string name="api_key_needed">Add your AI Gateway API key in openWisprReader first.</string>
+
+    <!-- Setup screen. -->
+    <string name="howto_title">How to use</string>
+    <string name="howto_steps">• Select text in any app and choose Summarize or Read aloud in the selection menu (it may be under ⋮).\n\n• Or share text to Summarize or Read aloud.\n\n• For text you can only copy: copy it, pull down Quick Settings and tap the Summarize or Read aloud tile. Add the tiles once with the pencil (edit) button in Quick Settings.\n\nNo special permissions or accessibility settings are needed.</string>
+    <string name="api_key_title">AI Gateway API key</string>
+    <string name="api_key_explainer">Your own Vercel AI Gateway key. It is stored encrypted on this phone and sent only to ai-gateway.vercel.sh. Text goes there only when you ask for a summary or a reading.</string>
+    <string name="api_key_hint">Paste your API key</string>
+    <string name="api_key_save">Save</string>
+    <string name="api_key_test">Test</string>
+    <string name="api_key_remove">Remove</string>
+    <string name="api_key_none">No key saved.</string>
+    <string name="api_key_saved">Key saved.</string>
+    <string name="api_key_testing">Testing…</string>
+    <string name="api_key_test_ok">The key works and inception/mercury-3 answered.</string>
+    <string name="api_key_test_failed">Test failed: %1$s</string>
+</resources>

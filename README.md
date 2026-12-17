@@ -35,4 +35,4 @@ Requires JDK 17 and the Android SDK (platform 35); Android 13+ on the phone.
 
 4. Open openAiReader, paste your [AI Gateway API key](https://vercel.com/docs/ai-gateway/authentication-and-byok), **Save**, **Test**.
 
-5. Add the tiles: pull down Quick Settings fully, tap the pencil (edit), drag **Summarize** (and **Read aloud**) into the active tiles.
+5. Add the tiles: in openAiReader, tap **Add Summarize** and **Add Read aloud** (Quick Settings tiles card) and confirm. Or pull down Quick Settings fully, tap the pencil (edit), and drag them into the active tiles.

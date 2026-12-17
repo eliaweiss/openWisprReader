@@ -29,7 +29,7 @@
 
     <!-- Setup screen. -->
     <string name="howto_title">How to use</string>
-    <string name="howto_steps">• Select text in any app and choose Summarize or Read aloud in the selection menu (it may be under ⋮).\n\n• Or share text to Summarize or Read aloud.\n\n• For text you can only copy: copy it, pull down Quick Settings and tap the Summarize or Read aloud tile. Add the tiles once with the pencil (edit) button in Quick Settings.\n\nNo special permissions or accessibility settings are needed.</string>
+    <string name="howto_steps">• Select text in any app and choose Summarize or Read aloud in the selection menu (it may be under ⋮).\n\n• Or share text to Summarize or Read aloud.\n\n• For text you can only copy: copy it, pull down Quick Settings and tap the Summarize or Read aloud tile. Add the tiles once with the buttons below.\n\nNo special permissions or accessibility settings are needed.</string>
     <string name="api_key_title">AI Gateway API key</string>
     <string name="api_key_explainer">Your own Vercel AI Gateway key. It is stored encrypted on this phone and sent only to ai-gateway.vercel.sh. Text goes there only when you ask for a summary or a reading.</string>
     <string name="api_key_hint">Paste your API key</string>
@@ -41,4 +41,14 @@
     <string name="api_key_testing">Testing…</string>
     <string name="api_key_test_ok">The key works and %1$s answered.</string>
     <string name="api_key_test_failed">Test failed: %1$s</string>
+
+    <!-- Quick Settings tiles. -->
+    <string name="tiles_title">Quick Settings tiles</string>
+    <string name="tiles_explainer">Summarize or read aloud whatever you copied: copy text, pull down Quick Settings and tap a tile.</string>
+    <string name="tile_add_summarize">Add Summarize</string>
+    <string name="tile_add_read_aloud">Add Read aloud</string>
+    <string name="tile_added">%1$s tile added to Quick Settings.</string>
+    <string name="tile_already_added">%1$s tile is already in Quick Settings.</string>
+    <string name="tile_not_added">%1$s tile was not added.</string>
+    <string name="tile_add_failed">Could not add the %1$s tile here (error %2$d). Add it with the pencil (edit) button in Quick Settings.</string>
 </resources>

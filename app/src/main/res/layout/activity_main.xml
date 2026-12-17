@@ -102,5 +102,52 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp" />
         </LinearLayout>
+
+        <!-- Quick Settings tiles -->
+        <LinearLayout style="@style/Owf.Card">
+
+            <TextView
+                style="@style/Owf.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tiles_title" />
+
+            <TextView
+                style="@style/Owf.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/text_gap"
+                android:text="@string/tiles_explainer" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/tile_add_summarize"
+                    style="@style/Owf.Button.Tonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tile_add_summarize" />
+
+                <Button
+                    android:id="@+id/tile_add_read_aloud"
+                    style="@style/Owf.Button.Tonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/tile_add_read_aloud" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tiles_status"
+                style="@style/Owf.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+        </LinearLayout>
     </LinearLayout>
 </ScrollView>
